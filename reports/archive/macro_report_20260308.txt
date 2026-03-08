@@ -1,0 +1,16 @@
+Macro Regime Snapshot
+=====================
+
+Date: 2026-03-31
+
+Yield Curve: 0.59
+Yield Curve Status: Positive
+
+Inflation YoY %: 2.13
+Unemployment 12M Change: 0.20
+Industrial Production YoY %: 1.29
+Credit Spreads: 3.00
+Credit Spread Z-Score: -0.99
+
+Macro Regime: Recovery
+Risk Score v1: -0.53
